@@ -13,3 +13,5 @@ Welcome to the CtenoTube wiki!
 * [Caulking Gun](https://www.mcmaster.com/7636t31) [$7.11]
 * [Shears or scissors](https://www.mcmaster.com/3608a24) [$15.60]
 * [Rigid plastic mesh 1/2" Square](https://jigglygreenhouse.com/store/jiggly-greenhouser-rigid-plastic-mesh-tree-guards-24-tall-6-inch-diameter-tree.html) [$4.77]
+* [Acrylic cement](https://www.mcmaster.com/7517a1) [$9.22]
+* [Syringe or applicator for acrylic cement](https://www.mcmaster.com/3478n11) [$2.10]
